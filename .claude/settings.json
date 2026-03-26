@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"d:/Dev/3E_Level2/.venv/Scripts/python\" -c \":*)",
+      "Bash(.venv/Scripts/python -m pyright Level3/agent-l3.py)",
+      "Bash(.venv/Scripts/pip install:*)",
+      "Bash(python -c \"import site; print\\(''\\\\n''.join\\(site.getsitepackages\\(\\) + [site.getusersitepackages\\(\\)]\\)\\)\")",
+      "Bash(find C:Python313Libsite-packages -type d -name *claude*)",
+      "Bash(python -c \"import claude_agent_sdk; import os; print\\(os.path.dirname\\(claude_agent_sdk.__file__\\)\\)\")",
+      "Read(//c/Users/alexa/AppData/Roaming/Python/Python313/site-packages/claude_agent_sdk/**)"
+    ]
+  }
+}

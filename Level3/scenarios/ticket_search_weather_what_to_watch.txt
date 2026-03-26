@@ -1,0 +1,5 @@
+Find me flights from Vancouver to Barcelona BCN on 2026-09-15 for 1 adult
+Give me more info about option one
+What weather will be there?
+What inresting I can watch there?
+Quit
